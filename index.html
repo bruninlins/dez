@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>Para você</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<section id="capa">
+  <button id="envelope" type="button" aria-label="Abrir a carta">
+    <span class="aba"></span><span class="selo">♥</span>
+  </button>
+  <h1>Para <span data-nome></span></h1>
+  <p>Toque no envelope para abrir.</p>
+</section>
+
+<main id="conteudo" hidden>
+  <article class="carta" id="carta" tabindex="-1"></article>
+
+  <section>
+    <h2>Estamos juntos há</h2>
+    <p id="tempo"></p>
+    <p id="relogio"></p>
+  </section>
+
+  <section>
+    <h2>Nossa história</h2>
+    <ol id="linha"></ol>
+  </section>
+
+  <section class="fim">
+    <p id="final"></p>
+    <button id="amo" type="button">Eu te amo</button>
+  </section>
+</main>
+<script src="config.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
